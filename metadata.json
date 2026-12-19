@@ -1,0 +1,6 @@
+{
+  "name": "LeafLens AI",
+  "description": "AI-powered plant disease detection system from leaf images with botanical diagnostics, recovery comparison, and crop care guidance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
